@@ -1,5 +1,5 @@
 {
-  "packVersion": "1b",
-  "mrpackUrl": "https://raw.githubusercontent.com/Strawberry-Sushi/nmt3-r/main/pack/nmt3-1b.mrpack",
-  "mrpackSha1": "f821f4f944d1d959342f65e5ccecfcd529c211dd"
+  "packVersion": "1c",
+  "mrpackUrl": "https://raw.githubusercontent.com/Strawberry-Sushi/nmt3-r/main/pack/nmt3-1c.mrpack",
+  "mrpackSha1": "22f84bb4e9653e178229f8ed60cb736367cb3f4a"
 }
