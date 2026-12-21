@@ -1,5 +1,6 @@
 {
   "packVersion": "1c",
   "mrpackUrl": "https://raw.githubusercontent.com/Strawberry-Sushi/nmt3-r/main/pack/nmt3-1c.mrpack",
-  "mrpackSha1": "22f84bb4e9653e178229f8ed60cb736367cb3f4a"
+  "mrpackSha1": "22f84bb4e9653e178229f8ed60cb736367cb3f4a",
+  "discordNoticeUrl": "https://nmt3-notice.nmt3-notice.workers.dev"
 }
